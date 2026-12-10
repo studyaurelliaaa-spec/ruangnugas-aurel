@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Detail Cafe | Ruang Nugas</title>
+
+    <meta name="description" content="Temukan informasi cafe di Kota Palu melalui Ruang Nugas.">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+    <!-- CSS Utama -->
+    <link rel="stylesheet" href="css/style.css">
+
+    <!-- CSS Khusus Detail Cafe -->
+    <link rel="stylesheet" href="css/detail-cafe.css">
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <header class="navbar">
+
+        <div class="container nav-container">
+
+            <a href="index.html" class="logo">
+                ruang<span>nugas.</span>
+            </a>
+
+            <nav class="nav-menu">
+                <a href="index.html">Beranda</a>
+                <a href="index.html#explore" class="active">Daftar Cafe</a>
+                <a href="index.html#about">Tentang Kami</a>
+            </nav>
+
+            <a href="index.html#explore" class="nav-button">
+                Explore Cafe
+            </a>
+
+        </div>
+
+    </header>
+
+
+    <!-- DETAIL CAFE -->
+    <main class="detail-page">
+
+        <div class="container">
+
+            <!-- Tombol Kembali -->
+            <a href="index.html#explore" class="detail-back">
+                <i class="fa-solid fa-arrow-left"></i>
+                Kembali ke daftar cafe
+            </a>
+
+
+            <!-- PROFIL UTAMA -->
+            <section class="cafe-hero">
+
+                <!-- Foto Cafe -->
+                <div class="cafe-hero-image">
+
+                    <img id="detailImage" src="" alt="Foto cafe">
+
+                    <div class="image-overlay">
+                        <span>
+                            <i class="fa-solid fa-mug-hot"></i>
+                            Ruang Nugas Recommendation
+                        </span>
+                    </div>
+
+                </div>
+
+
+                <!-- Identitas Cafe -->
+                <div class="cafe-hero-content">
+
+                    <span class="detail-eyebrow">
+                        DISCOVER YOUR SPACE
+                    </span>
+
+                    <span class="detail-category" id="detailCategory"></span>
+
+                    <h1 id="detailName">
+                        Memuat nama cafe...
+                    </h1>
+
+                    <p class="hero-location">
+                        <i class="fa-solid fa-location-dot"></i>
+                        <span id="detailLocation"></span>
+                    </p>
+
+                    <div class="hero-divider"></div>
+
+                    <p class="hero-description" id="detailDescription"></p>
+
+                    <div class="hero-note">
+                        <i class="fa-regular fa-lightbulb"></i>
+                        <span>
+                            Temukan informasi cafe sebelum menentukan tempat untuk belajar dan bersantai.
+                        </span>
+                    </div>
+
+                </div>
+
+            </section>
+
+
+            <!-- INFORMASI SINGKAT -->
+            <section class="quick-information">
+
+                <div class="quick-heading">
+                    <div>
+                        <span class="detail-eyebrow">GOOD TO KNOW</span>
+                        <h2>Informasi Cafe</h2>
+                    </div>
+
+                    <p>Hal penting sebelum kamu berkunjung.</p>
+                </div>
+
+
+                <div class="quick-grid">
+
+                    <!-- Alamat -->
+                    <div class="quick-card">
+
+                        <div class="quick-icon">
+                            <i class="fa-solid fa-map-location-dot"></i>
+                        </div>
+
+                        <div>
+                            <span>Alamat Lengkap</span>
+                            <p id="detailAddress"></p>
+                        </div>
+
+                    </div>
+
+
+                    <!-- Jam Operasional -->
+                    <div class="quick-card">
+
+                        <div class="quick-icon sage">
+                            <i class="fa-regular fa-clock"></i>
+                        </div>
+
+                        <div>
+                            <span>Jam Operasional</span>
+                            <p id="detailHours"></p>
+                        </div>
+
+                    </div>
+
+
+                    <!-- Harga -->
+                    <div class="quick-card">
+
+                        <div class="quick-icon terracotta">
+                            <i class="fa-solid fa-wallet"></i>
+                        </div>
+
+                        <div>
+                            <span>Kisaran Harga</span>
+                            <p id="detailPrice"></p>
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </section>
+
+
+            <!-- INFORMASI TAMBAHAN -->
+            <section class="detail-bottom">
+
+                <!-- Fasilitas -->
+                <div class="detail-extra-card">
+
+                    <div class="extra-heading">
+                        <div class="extra-icon">
+                            <i class="fa-solid fa-wifi"></i>
+                        </div>
+
+                        <div>
+                            <span class="detail-eyebrow">WHAT YOU CAN FIND</span>
+                            <h2>Fasilitas Cafe</h2>
+                        </div>
+                    </div>
+
+                    <div class="facility-list" id="detailFacilities"></div>
+
+                    <p class="facility-note">
+                        Ketersediaan fasilitas dapat berubah. Silakan konfirmasi langsung kepada pihak cafe.
+                    </p>
+
+                </div>
+
+
+                <!-- Lokasi -->
+                <div class="detail-map-card">
+
+                    <div class="map-decoration">
+                        <i class="fa-solid fa-location-dot"></i>
+                    </div>
+
+                    <span class="detail-eyebrow">FIND YOUR WAY</span>
+
+                    <h2>Temukan Lokasinya</h2>
+
+                    <p>
+                        Siap mengunjungi cafe ini? Buka lokasi melalui Google Maps untuk melihat petunjuk arah.
+                    </p>
+
+                    <a
+                        href="#"
+                        id="mapsButton"
+                        class="profile-maps-button"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        hidden
+                    >
+                        Lihat Google Maps
+                        <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                    </a>
+
+                    <p id="mapsUnavailable" class="maps-unavailable">
+                        Link Google Maps belum tersedia.
+                    </p>
+
+                </div>
+
+            </section>
+
+        </div>
+
+    </main>
+
+
+    <!-- FOOTER -->
+    <footer class="footer">
+
+        <div class="container footer-container">
+
+            <div class="footer-brand">
+
+                <a href="index.html" class="logo">
+                    ruang<span>nugas.</span>
+                </a>
+
+                <p>
+                    Find Your Space, Focus on Your Goals.
+                </p>
+
+            </div>
+
+            <div class="footer-info">
+
+                <p>
+                    &copy; 2026 Ruang Nugas. All Rights Reserved.
+                </p>
+
+                <span>Made with care in Palu.</span>
+
+            </div>
+
+        </div>
+
+    </footer>
+
+
+    <!-- JAVASCRIPT -->
+    <script src="js/data-cafe.js"></script>
+    <script src="js/detail-cafe.js"></script>
+
+</body>
+</html>
